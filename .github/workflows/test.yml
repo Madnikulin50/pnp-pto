@@ -22,7 +22,7 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends \
-            poppler-utils tesseract-ocr tesseract-ocr-rus
+            poppler-utils tesseract-ocr tesseract-ocr-rus unar libreoffice-writer
 
       - name: Build
         run: go build ./...
