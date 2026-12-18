@@ -5,12 +5,12 @@ package completion_test
 import (
 	"testing"
 
-	"github.com/madnikulin50/lowcode/agents/pto/internal/assumptions"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/canonjson"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/completion"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/contracts"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/formula"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/pyx"
+	"github.com/madnikulin50/pnp-pto/internal/assumptions"
+	"github.com/madnikulin50/pnp-pto/internal/canonjson"
+	"github.com/madnikulin50/pnp-pto/internal/completion"
+	"github.com/madnikulin50/pnp-pto/internal/contracts"
+	"github.com/madnikulin50/pnp-pto/internal/formula"
+	"github.com/madnikulin50/pnp-pto/internal/pyx"
 )
 
 var ref = pyx.M{"fileId": "pdf", "page": int64(1), "region": nil}

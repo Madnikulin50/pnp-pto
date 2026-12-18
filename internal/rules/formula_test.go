@@ -3,7 +3,7 @@ package rules
 import (
 	"testing"
 
-	"github.com/madnikulin50/lowcode/agents/pto/internal/contracts"
+	"github.com/madnikulin50/pnp-pto/internal/contracts"
 )
 
 func TestRegistryLoadsWithHashes(t *testing.T) {

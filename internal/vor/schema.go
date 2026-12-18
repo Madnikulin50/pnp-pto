@@ -1,10 +1,10 @@
 package vor
 
 import (
-	"github.com/madnikulin50/lowcode/agents/pto/internal/canonjson"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/contracts"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/inventory"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/pyx"
+	"github.com/madnikulin50/pnp-pto/internal/canonjson"
+	"github.com/madnikulin50/pnp-pto/internal/contracts"
+	"github.com/madnikulin50/pnp-pto/internal/inventory"
+	"github.com/madnikulin50/pnp-pto/internal/pyx"
 )
 
 func pagesOf(refs pyx.L) map[pyx.RefKey]bool {

@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"sort"
 
-	"github.com/madnikulin50/lowcode/agents/pto/internal/canonjson"
+	"github.com/madnikulin50/pnp-pto/internal/canonjson"
 )
 
 // M — сокращение для dict.

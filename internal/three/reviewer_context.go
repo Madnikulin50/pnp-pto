@@ -7,8 +7,8 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/madnikulin50/lowcode/agents/pto/internal/canonjson"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/pyx"
+	"github.com/madnikulin50/pnp-pto/internal/canonjson"
+	"github.com/madnikulin50/pnp-pto/internal/pyx"
 )
 
 // Версии портированного контракта упаковки.

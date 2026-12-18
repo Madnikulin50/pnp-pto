@@ -7,8 +7,8 @@ import (
 	"database/sql"
 	"encoding/json"
 
-	"github.com/madnikulin50/lowcode/agents/pto/internal/pyx"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/queue"
+	"github.com/madnikulin50/pnp-pto/internal/pyx"
+	"github.com/madnikulin50/pnp-pto/internal/queue"
 )
 
 // queueAdapter связывает очередь с одним заданием.

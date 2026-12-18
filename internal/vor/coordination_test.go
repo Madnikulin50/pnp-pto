@@ -5,9 +5,9 @@ package vor
 import (
 	"testing"
 
-	"github.com/madnikulin50/lowcode/agents/pto/internal/canonjson"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/contracts"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/pyx"
+	"github.com/madnikulin50/pnp-pto/internal/canonjson"
+	"github.com/madnikulin50/pnp-pto/internal/contracts"
+	"github.com/madnikulin50/pnp-pto/internal/pyx"
 )
 
 func mustBlock(t *testing.T, code string, fn func()) {

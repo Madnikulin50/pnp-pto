@@ -12,10 +12,10 @@ import (
 
 	"github.com/shopspring/decimal"
 
-	"github.com/madnikulin50/lowcode/agents/pto/assets"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/canonjson"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/contracts"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/pyx"
+	"github.com/madnikulin50/pnp-pto/assets"
+	"github.com/madnikulin50/pnp-pto/internal/canonjson"
+	"github.com/madnikulin50/pnp-pto/internal/contracts"
+	"github.com/madnikulin50/pnp-pto/internal/pyx"
 )
 
 // templatesFS — шаблоны из встроенных assets (assets/calculation_templates).

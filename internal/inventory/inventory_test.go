@@ -3,8 +3,8 @@ package inventory
 import (
 	"testing"
 
-	"github.com/madnikulin50/lowcode/agents/pto/internal/canonjson"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/pyx"
+	"github.com/madnikulin50/pnp-pto/internal/canonjson"
+	"github.com/madnikulin50/pnp-pto/internal/pyx"
 )
 
 var ref = pyx.M{"fileId": "f", "page": int64(1), "region": nil}

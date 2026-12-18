@@ -3,19 +3,19 @@
 package assumptions
 
 import (
-	"github.com/madnikulin50/lowcode/agents/pto/internal/completion"
+	"github.com/madnikulin50/pnp-pto/internal/completion"
 
 	"math/big"
 	"regexp"
 	"sort"
 
-	"github.com/madnikulin50/lowcode/agents/pto/internal/canonjson"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/contracts"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/formula"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/inventory"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/pyx"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/rules"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/vor"
+	"github.com/madnikulin50/pnp-pto/internal/canonjson"
+	"github.com/madnikulin50/pnp-pto/internal/contracts"
+	"github.com/madnikulin50/pnp-pto/internal/formula"
+	"github.com/madnikulin50/pnp-pto/internal/inventory"
+	"github.com/madnikulin50/pnp-pto/internal/pyx"
+	"github.com/madnikulin50/pnp-pto/internal/rules"
+	"github.com/madnikulin50/pnp-pto/internal/vor"
 )
 
 // Policy — порт POLICY.

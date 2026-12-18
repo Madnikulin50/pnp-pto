@@ -6,13 +6,13 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/madnikulin50/lowcode/agents/pto/assets"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/canonjson"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/contracts"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/geometry"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/processing"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/pyx"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/vor"
+	"github.com/madnikulin50/pnp-pto/assets"
+	"github.com/madnikulin50/pnp-pto/internal/canonjson"
+	"github.com/madnikulin50/pnp-pto/internal/contracts"
+	"github.com/madnikulin50/pnp-pto/internal/geometry"
+	"github.com/madnikulin50/pnp-pto/internal/processing"
+	"github.com/madnikulin50/pnp-pto/internal/pyx"
+	"github.com/madnikulin50/pnp-pto/internal/vor"
 )
 
 // AutonomyBundle — порт _bundle (config/okn-autonomy-policy.json).

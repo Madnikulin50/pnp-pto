@@ -3,8 +3,8 @@ package vor
 import (
 	"testing"
 
-	"github.com/madnikulin50/lowcode/agents/pto/internal/canonjson"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/pyx"
+	"github.com/madnikulin50/pnp-pto/internal/canonjson"
+	"github.com/madnikulin50/pnp-pto/internal/pyx"
 )
 
 // fixture — порт tests/test_project_quantities.fixture.

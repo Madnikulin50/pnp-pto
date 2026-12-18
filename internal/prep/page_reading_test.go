@@ -10,8 +10,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/madnikulin50/lowcode/agents/pto/internal/pyx"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/vor"
+	"github.com/madnikulin50/pnp-pto/internal/pyx"
+	"github.com/madnikulin50/pnp-pto/internal/vor"
 )
 
 // singlePagePDF — одностраничный PDF с текстом.

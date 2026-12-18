@@ -7,17 +7,17 @@ import (
 	"log"
 	"strings"
 
-	"github.com/madnikulin50/lowcode/agents/pto/internal/assumptions"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/canonjson"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/contracts"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/formula"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/inventory"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/prep"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/processing"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/pyx"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/rules"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/vor"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/workregistry"
+	"github.com/madnikulin50/pnp-pto/internal/assumptions"
+	"github.com/madnikulin50/pnp-pto/internal/canonjson"
+	"github.com/madnikulin50/pnp-pto/internal/contracts"
+	"github.com/madnikulin50/pnp-pto/internal/formula"
+	"github.com/madnikulin50/pnp-pto/internal/inventory"
+	"github.com/madnikulin50/pnp-pto/internal/prep"
+	"github.com/madnikulin50/pnp-pto/internal/processing"
+	"github.com/madnikulin50/pnp-pto/internal/pyx"
+	"github.com/madnikulin50/pnp-pto/internal/rules"
+	"github.com/madnikulin50/pnp-pto/internal/vor"
+	"github.com/madnikulin50/pnp-pto/internal/workregistry"
 )
 
 // ExecutionContract — порт CONTRACT.

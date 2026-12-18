@@ -3,12 +3,12 @@ package assumptions_test
 import (
 	"testing"
 
-	"github.com/madnikulin50/lowcode/agents/pto/internal/assumptions"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/canonjson"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/formula"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/inventory"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/pyx"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/vor"
+	"github.com/madnikulin50/pnp-pto/internal/assumptions"
+	"github.com/madnikulin50/pnp-pto/internal/canonjson"
+	"github.com/madnikulin50/pnp-pto/internal/formula"
+	"github.com/madnikulin50/pnp-pto/internal/inventory"
+	"github.com/madnikulin50/pnp-pto/internal/pyx"
+	"github.com/madnikulin50/pnp-pto/internal/vor"
 )
 
 var ref = pyx.M{"fileId": "pdf", "page": int64(1), "region": nil}

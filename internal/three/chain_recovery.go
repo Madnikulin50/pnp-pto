@@ -7,10 +7,10 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/madnikulin50/lowcode/agents/pto/internal/canonjson"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/contracts"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/formula"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/pyx"
+	"github.com/madnikulin50/pnp-pto/internal/canonjson"
+	"github.com/madnikulin50/pnp-pto/internal/contracts"
+	"github.com/madnikulin50/pnp-pto/internal/formula"
+	"github.com/madnikulin50/pnp-pto/internal/pyx"
 )
 
 // ChainInputsPolicy — порт POLICY.

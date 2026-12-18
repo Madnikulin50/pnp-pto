@@ -6,8 +6,8 @@ import (
 	"math"
 	"testing"
 
-	"github.com/madnikulin50/lowcode/agents/pto/internal/canonjson"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/pyx"
+	"github.com/madnikulin50/pnp-pto/internal/canonjson"
+	"github.com/madnikulin50/pnp-pto/internal/pyx"
 )
 
 func rect(x0, y0, x1, y1 float64) pyx.M {

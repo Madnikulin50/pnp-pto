@@ -19,7 +19,7 @@ import (
 	// lib/pq — тот же драйвер, что у server (store/adapters/rdbms).
 	_ "github.com/lib/pq"
 
-	"github.com/madnikulin50/lowcode/agents/pto/internal/canonjson"
+	"github.com/madnikulin50/pnp-pto/internal/canonjson"
 )
 
 //go:embed migrations/001_queue.sql

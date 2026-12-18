@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/madnikulin50/lowcode/agents/pto/internal/canonjson"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/pyx"
+	"github.com/madnikulin50/pnp-pto/internal/canonjson"
+	"github.com/madnikulin50/pnp-pto/internal/pyx"
 )
 
 // Иерархический composer (этап «большие документы», 2): когда сущности всех

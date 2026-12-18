@@ -1,4 +1,4 @@
-module github.com/madnikulin50/lowcode/agents/pto
+module github.com/madnikulin50/pnp-pto
 
 go 1.25.0
 
@@ -6,7 +6,7 @@ require (
 	github.com/go-chi/chi/v5 v5.3.2
 	github.com/ledongthuc/pdf v0.0.0-20261020125853-5e46805f718e
 	github.com/lib/pq v1.10.5
-	github.com/madnikulin50/lowcode/agents/sdk v0.0.0
+	github.com/madnikulin50/pnp-agent-sdk v1.0.0
 	github.com/pdfcpu/pdfcpu v0.10.2
 	github.com/prometheus/client_golang v1.24.1
 	github.com/santhosh-tekuri/jsonschema/v6 v6.0.2
@@ -48,5 +48,3 @@ require (
 	gopkg.in/ini.v1 v1.67.3 // indirect
 	gopkg.in/yaml.v2 v2.4.0 // indirect
 )
-
-replace github.com/madnikulin50/lowcode/agents/sdk => ../sdk

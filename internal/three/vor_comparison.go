@@ -7,8 +7,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/madnikulin50/lowcode/agents/pto/internal/pyx"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/xlsx"
+	"github.com/madnikulin50/pnp-pto/internal/pyx"
+	"github.com/madnikulin50/pnp-pto/internal/xlsx"
 )
 
 // ComparisonFile — эталонный файл комплекта (ВОР/ЛСР заказчика) для сверки.

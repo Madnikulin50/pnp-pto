@@ -7,7 +7,7 @@ import (
 
 	"github.com/shopspring/decimal"
 
-	"github.com/madnikulin50/lowcode/agents/pto/internal/contracts"
+	"github.com/madnikulin50/pnp-pto/internal/contracts"
 )
 
 // ruleBlock — конструктор кодов ошибок rule_runtime.

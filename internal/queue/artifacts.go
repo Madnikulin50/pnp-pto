@@ -8,7 +8,7 @@ import (
 	"fmt"
 	"sort"
 
-	"github.com/madnikulin50/lowcode/agents/pto/internal/canonjson"
+	"github.com/madnikulin50/pnp-pto/internal/canonjson"
 )
 
 // StageArtifact — строка inzh.stage_artifacts.

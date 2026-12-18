@@ -3,8 +3,8 @@ package vor
 import (
 	"encoding/json"
 
-	"github.com/madnikulin50/lowcode/agents/pto/internal/pyx"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/rules"
+	"github.com/madnikulin50/pnp-pto/internal/pyx"
+	"github.com/madnikulin50/pnp-pto/internal/rules"
 )
 
 // jsonNumber — алиас encoding/json.

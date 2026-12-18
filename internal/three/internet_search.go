@@ -8,9 +8,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/madnikulin50/lowcode/agents/pto/internal/canonjson"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/processing"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/pyx"
+	"github.com/madnikulin50/pnp-pto/internal/canonjson"
+	"github.com/madnikulin50/pnp-pto/internal/processing"
+	"github.com/madnikulin50/pnp-pto/internal/pyx"
 )
 
 // InternetSearchVersion — порт VERSION.

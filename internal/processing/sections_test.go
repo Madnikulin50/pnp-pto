@@ -4,7 +4,7 @@ import (
 	"strconv"
 	"testing"
 
-	"github.com/madnikulin50/lowcode/agents/pto/internal/pyx"
+	"github.com/madnikulin50/pnp-pto/internal/pyx"
 )
 
 func page(id string, pageNo int64, doc, text string) pyx.M {

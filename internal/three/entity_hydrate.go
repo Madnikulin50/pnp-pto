@@ -11,8 +11,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/madnikulin50/lowcode/agents/pto/internal/formula"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/pyx"
+	"github.com/madnikulin50/pnp-pto/internal/formula"
+	"github.com/madnikulin50/pnp-pto/internal/pyx"
 )
 
 func validFactUnit(u string) bool {

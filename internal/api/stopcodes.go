@@ -5,7 +5,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/madnikulin50/lowcode/agents/pto/assets"
+	"github.com/madnikulin50/pnp-pto/assets"
 )
 
 // stopCode — человекочитаемая расшифровка кода остановки для UI.

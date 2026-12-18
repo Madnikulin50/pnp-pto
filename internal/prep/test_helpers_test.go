@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/madnikulin50/lowcode/agents/pto/internal/canonjson"
+	"github.com/madnikulin50/pnp-pto/internal/canonjson"
 )
 
 func canon(v any) string {

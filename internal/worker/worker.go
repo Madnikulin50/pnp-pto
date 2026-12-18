@@ -20,14 +20,14 @@ import (
 	"sync"
 	"time"
 
-	"github.com/madnikulin50/lowcode/agents/pto/internal/canonjson"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/contracts"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/prep"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/processing"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/pyx"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/queue"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/three"
-	"github.com/madnikulin50/lowcode/agents/sdk/storage"
+	"github.com/madnikulin50/pnp-pto/internal/canonjson"
+	"github.com/madnikulin50/pnp-pto/internal/contracts"
+	"github.com/madnikulin50/pnp-pto/internal/prep"
+	"github.com/madnikulin50/pnp-pto/internal/processing"
+	"github.com/madnikulin50/pnp-pto/internal/pyx"
+	"github.com/madnikulin50/pnp-pto/internal/queue"
+	"github.com/madnikulin50/pnp-pto/internal/three"
+	"github.com/madnikulin50/pnp-agent-sdk/storage"
 )
 
 // Config — зависимости воркера.

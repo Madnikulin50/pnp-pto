@@ -15,7 +15,7 @@ import (
 
 	"github.com/ledongthuc/pdf"
 
-	"github.com/madnikulin50/lowcode/agents/pto/internal/pyx"
+	"github.com/madnikulin50/pnp-pto/internal/pyx"
 )
 
 // contentStream — декодированный поток содержимого страницы (все Contents).

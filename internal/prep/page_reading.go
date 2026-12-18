@@ -18,8 +18,8 @@ import (
 
 	"github.com/ledongthuc/pdf"
 
-	"github.com/madnikulin50/lowcode/agents/pto/internal/canonjson"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/pyx"
+	"github.com/madnikulin50/pnp-pto/internal/canonjson"
+	"github.com/madnikulin50/pnp-pto/internal/pyx"
 )
 
 // ReadingNumber — порт NUMBER. RE2 не поддерживает lookbehind — граница

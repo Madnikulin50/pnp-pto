@@ -1,8 +1,8 @@
 package three
 
 import (
-	"github.com/madnikulin50/lowcode/agents/pto/internal/processing"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/rules"
+	"github.com/madnikulin50/pnp-pto/internal/processing"
+	"github.com/madnikulin50/pnp-pto/internal/rules"
 )
 
 func init() {

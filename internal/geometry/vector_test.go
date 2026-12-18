@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/madnikulin50/lowcode/agents/pto/internal/pyx"
+	"github.com/madnikulin50/pnp-pto/internal/pyx"
 )
 
 // vectorFixturePDF — PDF с калибровочными линиями, прямоугольником и подписями

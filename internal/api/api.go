@@ -21,11 +21,11 @@ import (
 
 	"github.com/go-chi/chi/v5"
 
-	"github.com/madnikulin50/lowcode/agents/pto/internal/queue"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/three"
-	"github.com/madnikulin50/lowcode/agents/pto/internal/xlsx"
-	"github.com/madnikulin50/lowcode/agents/sdk"
-	"github.com/madnikulin50/lowcode/agents/sdk/storage"
+	"github.com/madnikulin50/pnp-pto/internal/queue"
+	"github.com/madnikulin50/pnp-pto/internal/three"
+	"github.com/madnikulin50/pnp-pto/internal/xlsx"
+	"github.com/madnikulin50/pnp-agent-sdk"
+	"github.com/madnikulin50/pnp-agent-sdk/storage"
 )
 
 // Config — зависимости API.
