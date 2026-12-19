@@ -1,0 +1,21 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="pto (debug)" type="GoApplicationRunConfiguration" factoryName="Go Application">
+    <module name="pnp-pto" />
+    <working_directory value="$PROJECT_DIR$" />
+    <parameters value="--listen=:8101 --public-url=http://localhost:8101 --api=$LOWCODE_API$" />
+    <envs>
+    <env name="LOWCODE_API" value="http://localhost:3333" />
+    <env name="AGENT_SHARED_SECRET" value="" />
+    <env name="TOKEN" value="" />
+    <env name="PTO_DSN" value="" />
+    <env name="MINIO_ENDPOINT" value="127.0.0.1:9000" />
+    <env name="MINIO_ACCESS_KEY" value="minioadmin" />
+    <env name="MINIO_SECRET_KEY" value="minioadmin" />
+    <env name="PTO_BUCKET" value="pto" />
+    </envs>
+    <kind value="PACKAGE" />
+    <package value="github.com/madnikulin50/pnp-pto" />
+    <directory value="$PROJECT_DIR$" />
+    <method v="2" />
+  </configuration>
+</component>
