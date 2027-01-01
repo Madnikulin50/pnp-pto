@@ -11,6 +11,7 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
+	sdk "github.com/madnikulin50/pnp-agent-sdk"
 	"io"
 	"log"
 	"net/http"
@@ -21,11 +22,10 @@ import (
 
 	"github.com/go-chi/chi/v5"
 
+	"github.com/madnikulin50/pnp-agent-sdk/storage"
 	"github.com/madnikulin50/pnp-pto/internal/queue"
 	"github.com/madnikulin50/pnp-pto/internal/three"
 	"github.com/madnikulin50/pnp-pto/internal/xlsx"
-	"github.com/madnikulin50/pnp-agent-sdk"
-	"github.com/madnikulin50/pnp-agent-sdk/storage"
 )
 
 // Config — зависимости API.
@@ -49,17 +49,19 @@ func New(cfg Config) *Server { return &Server{cfg: cfg} }
 
 // Routes — маршруты агента.
 func (s *Server) Routes(r chi.Router) {
+	leaseMW := sdk.RequireLicenseLease(sdk.LeaseOptionsFromEnv("pto"), "pto")
 	r.Route("/kits/{kitID}", func(r chi.Router) {
-		r.Post("/files", s.uploadFile)
-		r.Get("/files/*", s.downloadFile)
-		r.Post("/processing", s.startProcessing)
-		r.Post("/restart", s.restartProcessing)
+		r.With(leaseMW).Post("/files", s.uploadFile)
+		r.With(leaseMW).Get("/files/*", s.downloadFile)
+		r.With(leaseMW).Post("/processing", s.startProcessing)
+		r.With(leaseMW).Post("/restart", s.restartProcessing)
 		r.Post("/worker-results", s.workerResults)
-		r.Get("/vor.xlsx", s.vorXlsx)
-		r.Get("/vor.json", s.vorJSON)
-		r.Get("/extraction", s.extraction)
+		r.With(leaseMW).Get("/vor.xlsx", s.vorXlsx)
+		r.With(leaseMW).Get("/vor.json", s.vorJSON)
+		r.With(leaseMW).Get("/extraction", s.extraction)
 		r.Get("/status", s.kitStatus)
 	})
+	sdk.MountLicenseLeaseProbe(r, "/license-lease/verify", sdk.LeaseOptionsFromEnv("pto"), "pto")
 }
 
 func writeJSON(w http.ResponseWriter, status int, v any) {

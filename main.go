@@ -19,14 +19,14 @@ import (
 	_ "github.com/lib/pq"
 	"github.com/prometheus/client_golang/prometheus/promhttp"
 
+	"github.com/madnikulin50/pnp-agent-sdk"
+	"github.com/madnikulin50/pnp-agent-sdk/storage"
 	"github.com/madnikulin50/pnp-pto/internal/api"
 	"github.com/madnikulin50/pnp-pto/internal/llm"
 	"github.com/madnikulin50/pnp-pto/internal/processing"
 	"github.com/madnikulin50/pnp-pto/internal/queue"
 	"github.com/madnikulin50/pnp-pto/internal/three"
 	"github.com/madnikulin50/pnp-pto/internal/worker"
-	"github.com/madnikulin50/pnp-agent-sdk"
-	"github.com/madnikulin50/pnp-agent-sdk/storage"
 )
 
 // Version is the agent build version, set at link time:
@@ -61,6 +61,10 @@ func main() {
 	minioBucket := flag.String("minio-bucket", env("PTO_BUCKET", "pto"), "Bucket for kit originals and artifacts")
 	minioSecure := flag.Bool("minio-secure", env("MINIO_SECURE", "") == "true", "HTTPS to MinIO")
 	flag.Parse()
+
+	if err := sdk.ValidateLicenseLeaseEnv(sdk.LeaseOptionsFromEnv("pto")); err != nil {
+		log.Fatalf("license lease configuration: %v", err)
+	}
 
 	if *token == "" {
 		*token = sdk.SelfToken(*cortezaAPI)
