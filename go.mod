@@ -6,7 +6,7 @@ require (
 	github.com/go-chi/chi/v5 v5.3.2
 	github.com/ledongthuc/pdf v0.0.0-20261020125853-5e46805f718e
 	github.com/lib/pq v1.10.5
-	github.com/madnikulin50/pnp-agent-sdk v1.0.0
+	github.com/madnikulin50/pnp-agent-sdk v1.1.0
 	github.com/pdfcpu/pdfcpu v0.10.2
 	github.com/prometheus/client_golang v1.24.1
 	github.com/santhosh-tekuri/jsonschema/v6 v6.0.2
